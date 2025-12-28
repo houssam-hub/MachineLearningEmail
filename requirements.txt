@@ -1,0 +1,8 @@
+Flask==3.0.2
+flask-cors==4.0.1
+gunicorn==22.0.0
+joblib==1.4.2
+pandas==2.2.2
+numpy==2.0.1
+textblob==0.18.0.post0
+scikit-learn==1.6.1
